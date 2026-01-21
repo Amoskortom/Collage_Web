@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    .navbar{
+        background-color:limegreen;
+        padding: 15px 30px;
+        width:100%;
+    }
+    .nav-container{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        width:90%;
+    }
+    .logo{
+        color:white;
+        font-size:26px;
+        font-weight: bold;
+    }
+    .nav-menu{
+      display:flex;
+        list-style: none;
+        gap:40px;
+
+    }
+    .nav-link{
+        color:white;
+        text-decoration: none;
+        font-size: 19px;
+        font-weight: bold;
+    }
+    .signup_btn{
+        border-radius: 15px;
+        background-color:red;
+        color:blue;}
+        .signup_btn:hover{
+            background-color: black;
+            color:white;
+        }
+        .nav-link:hover{
+            background-color: black;
+            color: white;
+            border-radius: 15px;
+            padding:10px;
+        }
+        .heroimage{
+            border-radius:100px;
+            display: flex;
+            padding:10px;
+            margin:auto;
+        }
+
+</style>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            my brand
+        </div>
+        <ul class="nav-menu">
+            <li class="item"><a href="#" class="nav-link">home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
+            <li class="nav-item"><a href="#gallery" class="nav-link">gallery</a></li>
+        </ul> <br><br>
+        <div class="nav-button">
+            <button class="signup_btn">sign up</button>
+        </div>
+    </div>
+</nav>
+<br><br>
+<div class="heroimage">
+    <img src="../geoken_website/assets/images/flea-market-5002452_640.jpg" alt="">
+</div>
+</body>
+</html>
